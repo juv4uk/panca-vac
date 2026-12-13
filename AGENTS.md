@@ -98,3 +98,8 @@ without the repository's evidence gates.
 
 — Власник
 
+
+
+## Публічне джерело ліцензійної політики
+
+Повні нормативні правила, переваги та правові межі «ВОЛЬНОСТІ»: [Політика ліцензування «ВОЛЬНІСТЬ»](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md). Наші підтверджено оригінальні матеріали — під ВОЛЬНІСТЮ; сторонні матеріали зберігають власні ліцензії, copyright, attribution та NOTICE. Невідоме походження — BLOCK / ASK-OWNER.
