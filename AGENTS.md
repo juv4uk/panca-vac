@@ -2,13 +2,13 @@
 
 Наш підтверджений оригінальний авторський внесок — під ВОЛЬНОСТЯМИ; чужий код, upstream, форки, vendor, submodule, бібліотеки, дані, моделі, книги та медіа залишаються під їхніми власними ліцензіями і notices. Наявність компонента в репозиторії не переліцензовує його.
 
-**Єдина міжрепозиторна політика та повні правила застосування:** [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
+**Єдина міжрепозиторна політика та повні правила застосування:** [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
 
-Прочитай [єдину політику ВОЛЬНОСТЕЙ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md) та [реєстр походження](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
+Прочитай [єдину політику ВОЛЬНОСТЕЙ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md) та [реєстр походження](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
 
 **Переваги за задумом:** вільне користування, вивчення, зміна й творення нового; взаємність волі; симетрія автора й користувача; відмова від влади над наступником; прагнення залишати більше можливостей і менше залежності; простота людського прочитання. Не видавай цінності за юридичні гарантії.
 
-**Межі:** не називай ВОЛЬНІСТЬ MIT/GPL/Apache, copyleft, public domain, OSI-approved або стандартним SPDX ID (`LicenseRef-VOLNOSTI` — лише власний LicenseRef). Не домислюй патентний grant, гарантії, відповідальність, termination, sublicensing, source publication, share-alike чи галузеві обмеження. Архівні VEPL/HFL-умови не є чинними.
+**Межі:** не називай ВОЛЬНОСТІ MIT/GPL/Apache, copyleft, public domain, OSI-approved або стандартним SPDX ID (`LicenseRef-VOLNOSTI` — лише власний LicenseRef). Не домислюй патентний grant, гарантії, відповідальність, termination, sublicensing, source publication, share-alike чи галузеві обмеження. Архівні VEPL/HFL-умови не є чинними.
 
 Не змінюй кореневий LICENSE без прямого рішення власника. Перед копіюванням перевір автора, origin, точний upstream commit, LICENSE/NOTICE і scope; збережи чужі notices та історію. Внески контриб'юторів і AI/service-generated результати не стають нашими автоматично: перевір їхні умови та право на ліцензування. Невідоме = `NOT_VERIFIED / BLOCKED / ASK-OWNER`.
 
@@ -71,7 +71,7 @@ the ecosystem contract take precedence if they conflict.
   English, identifiers, APIs, commands, quotations, and code exactly.
 - The language-policy scope is all owner-authored repositories. Forks, mirrors,
   vendored dependencies, and upstream code do not become authored by presence.
-- Do not alter canonical `LICENSE`/`VOLNOST.md` text without a direct owner
+- Do not alter canonical `LICENSE` text without a direct owner
   decision; explain license boundaries in README.
 - Before committing any `.my`/`.wsm`, run `my-lisp --oracle-check`.
 - Always `git fetch` before push; inspect the diff and run relevant checks.
@@ -102,4 +102,4 @@ without the repository's evidence gates.
 
 ## Публічне джерело ліцензійної політики
 
-Повні нормативні правила, переваги та правові межі застосування ВОЛЬНОСТЕЙ: [Політика ліцензування «ВОЛЬНІСТЬ»](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md). Наші підтверджені оригінальні матеріали — під ВОЛЬНІСТЮ; сторонні матеріали зберігають власні ліцензії, copyright, attribution та NOTICE. Невідоме походження — BLOCK / ASK-OWNER.
+Повні нормативні правила, переваги та правові межі застосування ВОЛЬНОСТЕЙ: [Політика ВОЛЬНОСТЕЙ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md). Наші підтверджені оригінальні матеріали — під ВОЛЬНОСТЯМИ; сторонні матеріали зберігають власні ліцензії, copyright, attribution та NOTICE. Невідоме походження — BLOCK / ASK-OWNER.
