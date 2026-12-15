@@ -103,4 +103,4 @@ be ──→ uk
 
 
 
-Повна політика для агентів: [ВОЛЬНОСТІ та авторство](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
+Повна політика для агентів: [ВОЛЬНОСТІ та авторство](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
