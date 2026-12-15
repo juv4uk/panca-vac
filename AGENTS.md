@@ -8,9 +8,9 @@
 
 **Переваги за задумом:** вільне користування, вивчення, зміна й творення нового; взаємність волі; симетрія автора й користувача; відмова від влади над наступником; прагнення залишати більше можливостей і менше залежності; простота людського прочитання. Не видавай цінності за юридичні гарантії.
 
-**Межі:** не називай ВОЛЬНІСТЬ MIT/GPL/Apache, copyleft, public domain, OSI-approved або стандартним SPDX ID (`LicenseRef-Volnist` — лише власний LicenseRef). Не домислюй патентний grant, гарантії, відповідальність, termination, sublicensing, source publication, share-alike чи галузеві обмеження. Архівні VEPL/HFL-умови не є чинними.
+**Межі:** не називай ВОЛЬНІСТЬ MIT/GPL/Apache, copyleft, public domain, OSI-approved або стандартним SPDX ID (`LicenseRef-VOLNOSTI` — лише власний LicenseRef). Не домислюй патентний grant, гарантії, відповідальність, termination, sublicensing, source publication, share-alike чи галузеві обмеження. Архівні VEPL/HFL-умови не є чинними.
 
-Не змінюй кореневий LICENSE/VOLNOST.md без прямого рішення власника. Перед копіюванням перевір автора, origin, точний upstream commit, LICENSE/NOTICE і scope; збережи чужі notices та історію. Внески контриб'юторів і AI/service-generated результати не стають нашими автоматично: перевір їхні умови та право на ліцензування. Невідоме = `NOT_VERIFIED / BLOCKED / ASK-OWNER`.
+Не змінюй кореневий LICENSE/VOLNOSTI.md без прямого рішення власника. Перед копіюванням перевір автора, origin, точний upstream commit, LICENSE/NOTICE і scope; збережи чужі notices та історію. Внески контриб'юторів і AI/service-generated результати не стають нашими автоматично: перевір їхні умови та право на ліцензування. Невідоме = `NOT_VERIFIED / BLOCKED / ASK-OWNER`.
 
 
 
@@ -49,7 +49,7 @@
 - Scope мовної політики — усі авторські репозиторії власника. Форки,
   дзеркала, vendored-залежності й upstream-код не стають авторськими через
   локальну присутність.
-- Канонічний текст `LICENSE`/`VOLNOST.md` не змінювати без прямого рішення;
+- Канонічний текст `LICENSE`/`VOLNOSTI.md` не змінювати без прямого рішення;
   пояснення меж ліцензії писати в README.
 - Перед commit будь-якого `.my`/`.wsm` запускати `my-lisp --oracle-check`.
 - Перед push завжди робити `git fetch`; commit/push виконувати лише після
@@ -71,7 +71,7 @@ the ecosystem contract take precedence if they conflict.
   English, identifiers, APIs, commands, quotations, and code exactly.
 - The language-policy scope is all owner-authored repositories. Forks, mirrors,
   vendored dependencies, and upstream code do not become authored by presence.
-- Do not alter canonical `LICENSE`/`VOLNOST.md` text without a direct owner
+- Do not alter canonical `LICENSE`/`VOLNOSTI.md` text without a direct owner
   decision; explain license boundaries in README.
 - Before committing any `.my`/`.wsm`, run `my-lisp --oracle-check`.
 - Always `git fetch` before push; inspect the diff and run relevant checks.
