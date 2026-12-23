@@ -5,16 +5,16 @@
 - У кожному історичному commit tree підтвердженого авторського репозиторію кореневий `LICENSE` має дослівно містити канонічний текст **ВОЛЬНОСТІ**; SPDX-ідентифікатор — `LicenseRef-VOLNOSTI`.
 - Не додавай і не підмінюй кореневий LICENSE на MIT/GPL/Apache чи іншу ліцензію через шаблон, звичку, залежність, інструмент, CI або рішення агента. Це можливо лише за окремою прямою вказівкою власника.
 - Загальна заборона переписувати Git history має вузький виняток лише за прямою вказівкою власника на виправлення ліцензійної історії. Він охоплює лише кореневий `LICENSE` і завідомо помилкові повідомлення саме ліцензійних комітів; не змінюй авторів, комітерів, дати, порядок подій, код, сторонні файли чи provenance.
-- Upstream, форки, vendor, залежності, зовнішні внески, MIXED і NOT_VERIFIED матеріали зберігають власні ліцензії та notices. Не переписуй їхню історію й не застосовуй до них масову нормалізацію.
+- Upstream, форки, vendor, залежності, зовнішні внески й матеріали невстановленого походження зберігають власні ліцензії та notices. Не переписуй їхню історію й не застосовуй до них масову нормалізацію.
 - Перед публікацією перевір усі commit trees у heads/tags; після push перевір точний збіг віддалених refs. Не заявляй про очищення прихованих GitHub PR refs без підтвердження.
 <!-- OWNER-VOLNOSTI-HISTORY-DIRECTIVE-20261220:END -->
 
 
 Наш підтверджений оригінальний авторський внесок — під ВОЛЬНОСТЯМИ; чужий код, upstream, форки, vendor, submodule, бібліотеки, дані, моделі, книги та медіа залишаються під їхніми власними ліцензіями і notices. Наявність компонента в репозиторії не переліцензовує його.
 
-**Єдина міжрепозиторна політика та повні правила застосування:** [VOLNOSTI-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md).
+**Єдина міжрепозиторна політика та повні правила застосування:** [LICENSING-POLICY.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
 
-Прочитай [єдину політику ВОЛЬНОСТЕЙ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md) та [реєстр походження](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
+Прочитай [єдину політику ВОЛЬНОСТЕЙ](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md) та [реєстр походження](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/REPOSITORIES-LICENSE-AUDIT.md).
 
 **Переваги за задумом:** вільне користування, вивчення, зміна й творення нового; взаємність волі; симетрія автора й користувача; відмова від влади над наступником; прагнення залишати більше можливостей і менше залежності; простота людського прочитання.
 
@@ -22,7 +22,7 @@
 
 **Межі:** не називай ВОЛЬНОСТІ MIT/GPL/Apache, copyleft, public domain, OSI-approved або стандартним SPDX ID (`LicenseRef-VOLNOSTI` — лише власний LicenseRef). Не домислюй патентний grant, гарантії, відповідальність, termination, sublicensing, source publication, share-alike чи галузеві обмеження. Архівні VEPL/HFL-умови не є чинними.
 
-Не змінюй кореневий LICENSE без прямого рішення власника. Перед копіюванням перевір автора, origin, точний upstream commit, LICENSE/NOTICE і scope; збережи чужі notices та історію. Внески контриб'юторів і AI/service-generated результати не стають нашими автоматично: перевір їхні умови та право на ліцензування. Невідоме = `NOT_VERIFIED / BLOCKED / ASK-OWNER`.
+Не змінюй кореневий LICENSE без прямого рішення власника. Перед копіюванням перевір автора, origin, точний upstream commit, LICENSE/NOTICE і scope; збережи чужі notices та історію. Внески контриб'юторів і AI/service-generated результати не стають нашими автоматично: перевір їхні умови та право на ліцензування. Невідоме = `BLOCKED / ASK-OWNER`.
 
 
 
@@ -114,7 +114,7 @@ without the repository's evidence gates.
 
 ## Публічне джерело ліцензійної політики
 
-Повні нормативні правила, переваги та правові межі застосування ВОЛЬНОСТЕЙ: [Політика ВОЛЬНОСТЕЙ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOSTI-AND-AUTHORSHIP.md). Наші підтверджені оригінальні матеріали — під ВОЛЬНОСТЯМИ; сторонні матеріали зберігають власні ліцензії, copyright, attribution та NOTICE. Невідоме походження — BLOCK / ASK-OWNER.
+Повні нормативні правила, переваги та правові межі застосування ВОЛЬНОСТЕЙ: [Політика ВОЛЬНОСТЕЙ](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md). Наші підтверджені оригінальні матеріали — під ВОЛЬНОСТЯМИ; сторонні матеріали зберігають власні ліцензії, copyright, attribution та NOTICE. Невідоме походження — BLOCK / ASK-OWNER.
 
 
 <!-- OWNER-DEFAULT-BRANCH-FIRST:BEGIN -->
