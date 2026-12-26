@@ -52,8 +52,27 @@
 
 
 
+<!-- SENS-CURRENT-AUTHORITY-POINTER-2026-12-26:BEGIN -->
+## Чинні джерела SENS · 26.12.2026
+
+Перед будь-яким висновком про теперішню семантику, домени, викличність, транспорт або стан реалізації SENS спочатку відкрий [`sens/CURRENT.md`](https://github.com/juv4uk/sens/blob/main/CURRENT.md). Це єдина точка входу до актуального стану; її посилання на машинні джерела мають перевагу над датованими знімками нижче.
+
+- [`sens/contracts/language-contract-13-proposal.lisp`](https://github.com/juv4uk/sens/blob/main/contracts/language-contract-13-proposal.lisp) — Contract 13 ратифіковано власником 12.12.2026. Історичне слово `proposal` у назві файла залишене для сумісності; сам файл позначає контракт ратифікованим. Водночас він указує `executable-program = no`: не стверджуй, що транслятор і компілятор C13 уже підключені.
+- [`sens/contracts/language-contract-12.lisp`](https://github.com/juv4uk/sens/blob/main/contracts/language-contract-12.lisp) — поточний виконуваний маршрут Contract 12.0 / T5M, доки транслятор і компілятор C13 не інтегровані.
+- [`sens/language-contract.lisp`](https://github.com/juv4uk/sens/blob/main/language-contract.lisp) — сумісна точка входу; [карта повноважень](https://github.com/juv4uk/sens/blob/main/docs/semantic-authority-map.md) пояснює порядок джерел.
+
+Не зливай в одне поняття ратифікацію закону, резидентність домену, допуск до виклику, фактичну реалізацію, фізичне пакування/транспорт і доказ виконання. Кожне твердження звіряй з відповідним чинним джерелом та його межею доказу.
+
+`panca-vac` є доказовим корпусним проєктом: тексти, рукописні свідки, спостереження й зіставлення тут — дані та докази, а не автоматично функції SENS або резиденти домену. Не призначай координат, не ратифікуй значень і не виводь семантичної тотожності з текстової подібності.
+
+**English mirror.** For current SENS semantics and implementation status, start at `sens/CURRENT.md`; then distinguish owner-ratified Contract 13 (not yet executable) from the current executable Contract 12.0/T5M route. Keep ratification, domain residency, callability, implementation, transport, and execution evidence separate. Corpus observations in this repository are evidence/data, not automatically SENS functions or domain residents.
+
+<!-- SENS-CURRENT-AUTHORITY-POINTER-2026-12-26:END -->
+
 <!-- SENS-DOMAIN-LADDER-2026-10-08:BEGIN -->
-## Чинна доменна доктрина SENS — для всіх агентів (2026-10-08)
+## Історичний знімок доменної доктрини SENS (2026-10-08; не чинна специфікація)
+
+**Історична межа:** наведені нижче твердження фіксують стан на 08.10.2026. Вони збережені для походження й відтворення тогочасних рішень, але не є чинними інструкціями чи специфікацією. Якщо вони розходяться з джерелами в блоці «Чинні джерела SENS · 26.12.2026», застосовуй актуальні джерела, не переписуючи цей історичний запис.
 
 **Пріоритет:** цей розділ замінює будь-які застарілі твердження нижче про Sens8/Sid8/Function8 як універсальну основу мови. Він не скасовує локальні правила безпеки, тестування, CI, координації та специфічні контракти репозиторію. Для змін, не пов'язаних із SENS, не нав'язуйте семантику SENS стороннім системам.
 
